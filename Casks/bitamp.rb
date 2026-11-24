@@ -1,6 +1,6 @@
 cask "bitamp" do
-  version "0.16.1"
-  sha256 "8e566f11b3f22b593d6eea63b1dd2243336cd9bf854d7af066234d19760fdec8"
+  version "0.17.0"
+  sha256 "c6a13d5a24b115e89f2d6f53525dbf3aef603324da78662b241c6f5c738447fa"
 
   url "https://github.com/ryanromanov/Bitamp/releases/download/v#{version}/Bitamp-#{version}.zip"
   name "Bitamp"
