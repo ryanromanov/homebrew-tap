@@ -1,6 +1,6 @@
 cask "graupel" do
-  version "0.4.3"
-  sha256 "ef8874c43e750c4633b2477c1e46000f92a51eed918a44cfcb4f932b7b9047a5"
+  version "0.5.0"
+  sha256 "cd76e5827eac286a3a826909213c104233ecfe6d3ec5efeacb77f5b8a28c7581"
 
   url "https://github.com/ryanromanov/graupel/releases/download/v#{version}/Graupel-#{version}.zip"
   name "Graupel"
