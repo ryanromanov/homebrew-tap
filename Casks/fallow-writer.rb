@@ -1,6 +1,6 @@
 cask "fallow-writer" do
-  version "1.0.0"
-  sha256 "0ea3b47a4aebfb19e7544ffe043f4bb5db83d47d0a598efd487784d2699a4424"
+  version "1.1.0"
+  sha256 "b8b35435c09f925e1cccd445c46e131d9923194aaa66159105b92dbf33f7fbb8"
 
   url "https://github.com/ryanromanov/fallow-writer/releases/download/v#{version}/Fallow-#{version}.zip"
   name "Fallow"
